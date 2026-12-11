@@ -1,0 +1,12 @@
+{
+  "name": "git-commit-gen",
+  "version": "0.1.0",
+  "description": "Generate git commit messages from staged diff using LLMs (OpenAI, Anthropic, Ollama).",
+  "type": "module",
+  "bin": { "git-commit-gen": "./dist/cli.js" },
+  "scripts": { "build": "tsc", "dev": "node --loader tsx src/cli.ts", "start": "node dist/cli.js" },
+  "dependencies": {},
+  "devDependencies": { "typescript": "^5.6.0", "tsx": "^4.0.0", "@types/node": "^22.0.0" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/alien177122/git-commit-gen" }
+}
