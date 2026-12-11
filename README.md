@@ -15,6 +15,8 @@ git add .
 git-commit-gen
 # or
 git-commit-gen --provider openai --model gpt-4o-mini
+git-commit-gen --dry-run
+git-commit-gen -y
 ```
 
 ## Features
@@ -23,6 +25,17 @@ git-commit-gen --provider openai --model gpt-4o-mini
 - Supports OpenAI, Anthropic, Ollama
 - Conventional Commits format
 - Interactive confirmation before commit
+- `--dry-run` to preview only
+
+## Environment
+
+```bash
+export OPENAI_API_KEY=sk-...
+# or
+export ANTHROPIC_API_KEY=sk-ant-...
+# or use Ollama locally
+export PROVIDER=ollama
+```
 
 ## License
 
