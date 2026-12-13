@@ -1,6 +1,15 @@
 # git-commit-gen
 
-Generate conventional commit messages from your staged diff using LLMs.
+Generate conventional commit messages from your staged diff using LLMs (OpenAI, Anthropic, Ollama).
+
+## Features
+
+- Reads `git diff --cached`
+- Supports OpenAI, Anthropic, Ollama
+- Conventional Commits format
+- Interactive confirmation before commit
+- `--dry-run` to preview only
+- `--yes` to skip confirmation
 
 ## Install
 
@@ -13,19 +22,10 @@ npm i -g git-commit-gen
 ```bash
 git add .
 git-commit-gen
-# or
 git-commit-gen --provider openai --model gpt-4o-mini
 git-commit-gen --dry-run
 git-commit-gen -y
 ```
-
-## Features
-
-- Reads `git diff --cached`
-- Supports OpenAI, Anthropic, Ollama
-- Conventional Commits format
-- Interactive confirmation before commit
-- `--dry-run` to preview only
 
 ## Environment
 
